@@ -1,37 +1,5 @@
 [
   {
-    "id": 1797736828893,
-    "batchNum": 6,
-    "batchName": "Lote Perfume California 60ml",
-    "units": 3,
-    "stepTimes": [
-      14.2,
-      22.57,
-      6.009,
-      0.988,
-      2.028
-    ],
-    "unitStepTimes": [
-      4.733333333333333,
-      7.523333333333333,
-      2.003,
-      0.3293333333333333,
-      0.676
-    ],
-    "stepNames": [
-      "Comprobar frascos",
-      "Llenar con concentrado aromático",
-      "Llenar con alcohol de perfumería",
-      "Inspección visual (turbidez/residuos)",
-      "Colocar y ajustar válvula"
-    ],
-    "totalBatchSeconds": 45.794999999999995,
-    "avgSecPerUnit": 15.264999999999999,
-    "bottleneck": "Llenar con concentrado aromático",
-    "issues": [],
-    "timestamp": "20/12/2026 12:20 a.m."
-  },
-  {
     "id": 1794525856582,
     "batchNum": 5,
     "batchName": "Lote Perfume California 60ml",
